@@ -34,7 +34,39 @@ The GitHub action will automatically build the ASIC files using [LibreLane](http
 ## What next?
 
 - [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
+## Diseño y Funcionamiento (Space Invaders)
+*Design:##
+This project is a minimalist hardware implementation of ##Space Invaders##.
+
+##How ​​it works:##
+- ##Video:## Produces a standard VGA signal at 640x480 @60Hz (assuming a 25.175 MHz clock).
+
+- ##Game Logic:## A logic grid processes the aliens' coordinates; the hardware draws them in real time by checking the counter bits.
+
+- ##Collisions:## If the player's laser intercepts an enemy block in sync, it eliminates that alien in the memory register of the next vertical cycle.
+
+##How ​​to test it:##
+1. You need a ##VGA PMOD## connected to the output pins (`uo_out`).
+
+2. You need a ##Gamepad PMOD## compatible with the SNES/NES protocol connected to the inputs (`ui_in`).
+
+3. Set the main clock to `25.175 MHz`.
+
+4. Release the reset signal. Move your player (Green) with the left/right direction keys of the Gamepad; use the A/B Button to fire your laser (Blue) and destroy the invaders (Red) at the top before they fully descend.
+
+##Diseño:##
+Este proyecto es una implementación minimalista en hardware de ##Space Invaders##
+
+##Cómo funciona:##
+- ##Video:## Produce una señal estándar VGA a 640x480 @60Hz (asumiendo reloj a 25.175 MHz).
+- ##Lógica del Juego:## Una cuadrícula lógica procesa las coordenadas de los alienígenas; el hardware dibuja en tiempo real comprobando los bits de los contadores.
+- ##Colisiones:## Si el láser del jugador intercepta en sincronía un bloque enemigo, elimina a dicho alien en el registro en memoria del siguiente ciclo vertical.
+
+##Cómo probarlo:##
+1. Requieres un ##VGA PMOD## conectado a los pines de salida (`uo_out`).
+2. Requiere un ##Gamepad PMOD## compatible con protocolo de SNES/NES en las entradas (`ui_in`).
+3. Fija el reloj principal en `25.175 MHz`.
+4. Libera la señal de reset. Mueve tu jugador (Verde) con las teclas de dirección izquierda/derecha del Gamepad; usa el Botón A/B para disparar tu láser (Azul) y destruir a los invasores (Rojos) de la parte superior antes que desciendan por completo.
 - Share your project on your social network of choice:
   - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
   - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
